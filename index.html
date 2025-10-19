@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratikum 2 Cart</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f9f9f9; color: #333;">
+
+    <div style="width: 100%; min-height: 100vh; background-color: #ffffff; border: 1px solid #ddd; box-sizing: border-box; display: flex; flex-direction: column;">
+
+        <header style="padding: 20px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
+            <div style="font-weight: bold; font-size: 20px;">Site Name</div>
+            <nav>
+                <a href="#" style="margin-left: 15px; text-decoration: none; color: #007bff;">Category 1</a>
+                <a href="#" style="margin-left: 15px; text-decoration: none; color: #007bff;">Category 2</a>
+                <a href="#" style="margin-left: 15px; text-decoration: none; color: #007bff;">Category 3</a>
+            </nav>
+            <div>
+                <a href="#" style="text-decoration: none; color: #333; font-weight: bold;">🛒 Cart (1)</a>
+            </div>
+        </header>
+
+        <main style="padding: 30px; display: flex; gap: 30px; flex-grow: 1; max-width: 1100px; margin: 0 auto; width: 100%; box-sizing: border-box;">
+
+            <div style="flex: 2;">
+                <h1 style="margin-top: 0; font-size: 28px; font-weight: 500;">Your Cart</h1>
+                
+                <div style="display: flex; border-bottom: 1px solid #ccc; padding-bottom: 10px; margin-bottom: 20px; font-weight: bold; color: #555;">
+                    <div style="flex: 3;">Item</div>
+                    <div style="flex: 1; text-align: left;">Price</div>
+                    <div style="flex: 1; text-align: left;">Quantity</div>
+                </div>
+
+                <div style="display: flex; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 20px;">
+                    <div style="flex: 3; display: flex; align-items: center;">
+                        <img src="assets/img/kaos item.jpeg" style="width: 80px; height: 80px; border: 1px solid #ccc; background-color: #f0f0f0; text-align: center; line-height: 80px; color: #999; flex-shrink: 0;">
+                            
+                        <div style="margin-left: 15px;">
+                            <div style="font-weight: bold;">T-Shirt</div>
+                            <div style="font-size: 14px; color: #777;">Size: Small</div>
+                        </div>
+                    </div>
+                    <div style="flex: 1; font-weight: bold;">$20.00</div>
+                    <div style="flex: 1;">
+                        <input type="number" value="1" style="width: 50px; padding: 5px; text-align: center; border: 1px solid #ccc;">
+                    </div>
+                </div>
+
+                <div style="text-align: right; margin-top: 20px; font-size: 18px; font-weight: bold;">
+                    Subtotal: $20.00
+                </div>
+            </div>
+
+            <div style="flex: 1; border: 1px solid #ccc; padding: 20px; height: fit-content;">
+                <h2 style="margin-top: 0; font-size: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Summary (1 item)</h2>
+                
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px;">
+                    <span>Subtotal</span>
+                    <span style="font-weight: bold;">$20.00</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px;">
+                    <span>Shipping</span>
+                    <span>2.20</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 14px;">
+                    <span>Est. Taxes</span>
+                    <span>1.40</span>
+                </div>
+
+                <div style="display: flex; justify-content: space-between; border-top: 1px solid #ccc; padding-top: 15px; font-size: 18px; font-weight: bold;">
+                    <span>Total</span>
+                    <span>$20.00</span>
+                </div>
+
+                <form action="output.php" method="post">
+                    <input type="hidden" name="item_subtotal" value="20.00">
+                    <input type="hidden" name="item_shipping" value="2.20">
+                    <input type="hidden" name="item_taxes" value="1.40">
+                    <input type="hidden" name="customer_name" value="Kenny">
+                    <button type="submit" style="width: 100%; background-color: #007bff; color: white; padding: 12px; border: none; cursor: pointer; font-size: 16px; font-weight: bold; margin-top: 20px;">
+                        Checkout
+                    </button>
+                </form>
+            </div>
+
+        </main>
+
+        <footer style="padding: 20px; border-top: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; font-size: 14px; background-color: #f9f9f9; flex-shrink: 0;">
+            <div>
+                <a href="#" style="margin-right: 15px; text-decoration: none; color: #007bff;">Category X</a>
+                <a href="#" style="margin-right: 15px; text-decoration: none; color: #007bff;">Category Y</a>
+                <a href="#" style="margin-right: 15px; text-decoration: none; color: #007bff;">Category Z</a>
+            </div>
+            <div>
+                <span style="margin-right: 10px;">Stay In Touch! Join our Newsletter:</span>
+                <input type="email" placeholder="Enter Email" style="padding: 5px; border: 1px solid #ccc;">
+                <button style="padding: 5px 10px; background-color: #555; color: white; border: none; cursor: pointer;">Subscribe</button>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
